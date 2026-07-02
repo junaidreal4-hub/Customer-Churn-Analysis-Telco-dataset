@@ -1,0 +1,1 @@
+{"model": "Linear Regression", "r2": 0.9986807325763278, "rmse": 1.0798863131457428, "mae": 0.8648441781527108, "note": "TotalCharges excluded to prevent data leakage"}
